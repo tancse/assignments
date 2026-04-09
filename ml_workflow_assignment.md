@@ -1,11 +1,11 @@
 # Dataset
-Column	                                Description
-customer_id	                          Unique customer identifier
-order_count_last_90d	                Number of orders placed in the last 90 days
-avg_order_value	                      Average order value in INR
-days_since_last_order	                Days elapsed since the customer's most recent order
-repeat_purchase_flag	                1 if the customer made a repeat purchase within 30 days, 0 otherwise
-discount_used_on_repeat_order	        Discount applied on the repeat purchase order
+Column	                         |       Description
+customer_id	                     |     Unique customer identifier
+order_count_last_90d	           |     Number of orders placed in the last 90 days
+avg_order_value	                 |     Average order value in INR
+days_since_last_order	           |     Days elapsed since the customer's most recent order
+repeat_purchase_flag	           |     1 if the customer made a repeat purchase within 30 days, 0 otherwise
+discount_used_on_repeat_order	   |     Discount applied on the repeat purchase order
 
 # Task 1
 Identify which column in the dataset is the label, and which column, if included as a feature, would introduce data leakage. 
