@@ -27,19 +27,36 @@ and briefly explain why each step matters before jumping to a complex model.
 
 # Answer
 Steps to be completed before training the model according to the ML workflow is as follows.
+
     - Frame
+    
         Understand the problem and check whether it is a classification or regression problem.
+        
     - Audit 
+    
         collect data, do data analysis, check the PII of the collected data.
+        
     - Features
+    
         Decide which columns are necessary to predict and which will cause data leakage for the model.
+        
     - Split
+    
         Split the data set into three parts, training 70%, testing 15%, validation 15%.
+        
     - Baselines
+    
         Do a simplest prediction using the dummy baseline models availabel or by ourselves.
+        
     - Train
+    
         Now train the model with the splitted dataset using the training data alone.
+        
     - Iterate
+    
         Do fine tuning to improve the prediction accuracy of the model.
+        
     - Evaluate
+    
         Test the model using the testing data to validate the model learning.
+        
