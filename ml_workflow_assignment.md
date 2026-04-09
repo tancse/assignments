@@ -14,9 +14,11 @@ For each, write one sentence justifying your choice.
 
 # Answer
 Label : repeat_purchase_flag
+
 Justification: This column has the Binary value yes or no encrypted in scalar values, whether the customer will repeat purchase within 30 days or not.
 
 Data Leaky : discount_used_on_repeat_order
+
 Justification : This column is the data leakage column which might confuse the model, the discount offer can has more other restrictions like only applicable for the first time repurchase and not for the other times, may be the discount is not applicable to certain products or this offer might also be removed.
 
 # Task 2
